@@ -1,20 +1,20 @@
 {
-  "name": "pyink",
-  "package": "pyink",
-  "version": "1.0.0",
-  "title": "مكتبة pyink — مكتبة pyink للغة APL للغة APL",
-  "description": "مكتبة pyink للغة APL. كلمات عربية للغة APL تلف حزمة pyink.",
-  "entry": "pyink_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyink"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyink"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyink"
+ "name": "pyink",
+ "package": "pyink",
+ "version": "1.0.0",
+ "title": "مكتبة pyink للغة APL",
+ "description": "مكتبة pyink للغة APL. كلمات عربية للغة APL تلف حزمة pyink.",
+ "entry": "pyink_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyink"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyink"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyink"
 }
