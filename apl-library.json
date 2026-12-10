@@ -3,7 +3,7 @@
  "package": "pyink",
  "version": "1.0.0",
  "title": "مكتبة pyink للغة APL",
- "description": "مكتبة pyink للغة APL. كلمات عربية للغة APL تلف حزمة pyink.",
+ "description": "تنسيق شيفرة بايثون بأسماء عربية: الأسطر والتعليقات والكاش.",
  "entry": "pyink_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
